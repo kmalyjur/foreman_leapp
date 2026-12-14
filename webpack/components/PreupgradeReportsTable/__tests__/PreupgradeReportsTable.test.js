@@ -74,6 +74,7 @@ const mockEntries = Array.from({ length: 12 }, (_, i) => ({
 }));
 
 describe('PreupgradeReportsTable', () => {
+
   beforeEach(() => {
     jest.clearAllMocks();
 

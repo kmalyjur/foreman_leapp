@@ -20,11 +20,11 @@ import {
 import { ExpandableRowContent, Tbody, Td, Tr } from '@patternfly/react-table';
 import { translate as __ } from 'foremanReact/common/I18n';
 import { foremanUrl } from 'foremanReact/common/helpers';
-import { Table } from 'foremanReact/components/PF4/TableIndexPage/Table/Table';
-import SelectAllCheckbox from 'foremanReact/components/PF4/TableIndexPage/Table/SelectAllCheckbox';
-import { useBulkSelect } from 'foremanReact/components/PF4/TableIndexPage/Table/TableHooks';
-import { RowSelectTd } from 'foremanReact/components/PF4/TableIndexPage/RowSelectTd';
-import { getColumnHelpers } from 'foremanReact/components/PF4/TableIndexPage/Table/helpers';
+import { Table } from 'foremanReact/components/PF/TableIndexPage/Table/Table';
+import SelectAllCheckbox from 'foremanReact/components/PF/TableIndexPage/Table/SelectAllCheckbox';
+import { useBulkSelect } from 'foremanReact/components/PF/TableIndexPage/Table/TableHooks';
+import { RowSelectTd } from 'foremanReact/components/PF/TableIndexPage/RowSelectTd';
+import { getColumnHelpers } from 'foremanReact/components/PF/TableIndexPage/Table/helpers';
 import { getControllerSearchProps, STATUS } from 'foremanReact/constants';
 import SearchBar from 'foremanReact/components/SearchBar';
 import { APIActions } from 'foremanReact/redux/API';
@@ -395,7 +395,7 @@ const PreupgradeReportsTable = ({ data = {} }) => {
             className="leapp-toolbar-filter-group"
           >
             {hasData && (
-              <ToolbarItem spacer={{ default: 'spacerNone' }}>
+              <ToolbarItem gap={{ default: 'gapNone' }}>
                 <SelectAllCheckbox
                   selectAll={selectAll}
                   selectPage={selectPage}
@@ -421,10 +421,7 @@ const PreupgradeReportsTable = ({ data = {} }) => {
             )}
           </ToolbarGroup>
 
-          <ToolbarGroup
-            align={{ default: 'alignRight' }}
-            variant="button-group"
-          >
+          <ToolbarGroup align={{ default: 'alignEnd' }} variant="action-group">
             <ToolbarItem>
               <Button
                 variant="secondary"
